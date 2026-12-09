@@ -5,8 +5,11 @@
 ![Interfaces](https://img.shields.io/badge/interfaces-UART%20%7C%20PWM%20%7C%20optical-6f42c1)
 ![Tests](https://img.shields.io/badge/system%20tests-4%2F4%20passed-brightgreen)
 ![License](https://img.shields.io/badge/license-MIT-green)
+[![Release](https://img.shields.io/github/v/release/andyan5621-commits/satellite-communication-system)](https://github.com/andyan5621-commits/satellite-communication-system/releases/latest)
 
 An autonomous **ground-to-satellite free-space optical link**. A ground station sends a text message to a moving satellite model over a **laser beam**, and two **servo-driven mirrors** keep the beam on the satellite as it moves. The system runs on Xilinx **PYNQ-Z2** (Zynq-7000) boards, and all firmware is written in embedded C.
+
+**Docs:** [System design](docs/system-design.md) · [Verification](docs/verification.md) · [Architecture & wiring](docs/architecture.md) · [Protocols](docs/protocol.md) · [Calibration](docs/calibration.md) · [Development path](docs/development.md)
 
 <p align="center">
   <img src="docs/images/uart_waveform_scope.jpg" width="48%" alt="UART message waveform captured on an oscilloscope">
