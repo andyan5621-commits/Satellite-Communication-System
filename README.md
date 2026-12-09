@@ -5,7 +5,7 @@
 ![Interfaces](https://img.shields.io/badge/interfaces-UART%20%7C%20PWM%20%7C%20optical-6f42c1)
 ![Tests](https://img.shields.io/badge/system%20tests-4%2F4%20passed-brightgreen)
 ![License](https://img.shields.io/badge/license-MIT-green)
-[![Release](https://img.shields.io/github/v/release/andyan5621-commits/satellite-communication-system)](https://github.com/andyan5621-commits/satellite-communication-system/releases/latest)
+[![Release](https://img.shields.io/github/v/release/andyan5621-commits/Satellite-Communication-System)](https://github.com/andyan5621-commits/Satellite-Communication-System/releases/latest)
 
 An autonomous **ground-to-satellite free-space optical link**. A ground station sends a text message to a moving satellite model over a **laser beam**, and two **servo-driven mirrors** keep the beam on the satellite as it moves. The system runs on Xilinx **PYNQ-Z2** (Zynq-7000) boards, and all firmware is written in embedded C.
 
@@ -130,8 +130,8 @@ Wiring and pin assignments: [docs/architecture.md](docs/architecture.md).
 The code targets the TU/e **libpynq** library (`5EWC0-2023 v0.2.6`), which comes preinstalled on the course PYNQ image. Build natively on the board:
 
 ```bash
-git clone https://github.com/andyan5621-commits/satellite-communication-system.git
-cd satellite-communication-system
+git clone https://github.com/andyan5621-commits/Satellite-Communication-System.git
+cd Satellite-Communication-System
 
 make firmware                      # the four deployed modules
 make                               # everything: firmware, tools, algorithms, bring-up
