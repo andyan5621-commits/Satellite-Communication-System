@@ -1,5 +1,6 @@
 # Satellite Laser Communication System
 
+[![Static analysis](https://github.com/andyan5621-commits/Satellite-Communication-System/actions/workflows/static-analysis.yml/badge.svg)](https://github.com/andyan5621-commits/Satellite-Communication-System/actions/workflows/static-analysis.yml)
 ![Language](https://img.shields.io/badge/language-C99-00599C?logo=c&logoColor=white)
 ![Platform](https://img.shields.io/badge/platform-PYNQ--Z2%20(Zynq--7000)-E01F27)
 ![Interfaces](https://img.shields.io/badge/interfaces-UART%20%7C%20PWM%20%7C%20optical-6f42c1)
@@ -147,7 +148,7 @@ make run-laser_module        # ground station: transmitter
 make run-decoding_module     # satellite: receiver
 ```
 
-All 16 targets compile without warnings with `-std=c99 -Wall -Wextra` on the board's GCC 11.2.
+All 16 targets compile without warnings with `-std=c99 -Wall -Wextra` on the board's GCC 11.2, and every push is checked with [cppcheck](.github/workflows/static-analysis.yml) in CI.
 
 **Bring-up sequence:**
 1. `make run-servo_calibration`: jog the beam onto the 4 corners of the satellite plane, then paste the printed constants into `firmware/tracking_module/main.c`.

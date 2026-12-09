@@ -1,0 +1,35 @@
+name: Static analysis
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  cppcheck:
+    name: cppcheck (C99)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install cppcheck
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends cppcheck
+
+      - name: Run cppcheck
+        # libpynq is the board-side HAL and is not part of this repository,
+        # so its header is not resolved here; all project code is still analysed.
+        run: |
+          cppcheck --version
+          cppcheck \
+            --std=c99 \
+            --enable=warning,performance,portability \
+            --inline-suppr \
+            --error-exitcode=1 \
+            --suppress=missingIncludeSystem \
+            --suppress=missingInclude \
+            --template='{file}:{line}: {severity}: {message} [{id}]' \
+            firmware tools algorithms bringup
